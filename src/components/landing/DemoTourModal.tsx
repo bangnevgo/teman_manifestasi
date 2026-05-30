@@ -261,9 +261,18 @@ export default function DemoTourModal({ isOpen, onClose }: DemoTourModalProps) {
 function MockupRenderer({ type, color }: { type: string; color: string }) {
   const cardStyle = {
     background: 'rgba(30,16,50,0.5)',
-    borderWidth: '1px',
-    borderStyle: 'solid',
-    borderColor: 'var(--border-color)',
+    borderTopWidth: '1px',
+    borderRightWidth: '1px',
+    borderBottomWidth: '1px',
+    borderLeftWidth: '1px',
+    borderTopStyle: 'solid',
+    borderRightStyle: 'solid',
+    borderBottomStyle: 'solid',
+    borderLeftStyle: 'solid',
+    borderTopColor: 'var(--border-color)',
+    borderRightColor: 'var(--border-color)',
+    borderBottomColor: 'var(--border-color)',
+    borderLeftColor: 'var(--border-color)',
     borderRadius: '12px',
     padding: '1rem',
   };
