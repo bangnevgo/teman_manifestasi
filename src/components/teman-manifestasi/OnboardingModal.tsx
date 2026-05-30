@@ -98,7 +98,7 @@ export default function OnboardingModal({ onClose }: { onClose: () => void }) {
   return (
     <div
       className="fixed inset-0 z-50 flex items-center justify-center p-4"
-      style={{ background: 'rgba(0,0,0,0.7)', backdropFilter: 'blur(8px)' }}
+      style={{ background: 'rgba(0,0,0,0.35)', backdropFilter: 'blur(2px)' }}
     >
       <div
         className="w-full max-w-lg rounded-2xl p-8 space-y-6"
