@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import DemoTourModal from './DemoTourModal';
 import {
   Sparkles,
   Brain,
@@ -198,6 +199,7 @@ function BenefitItem({ text }: { text: string }) {
 /* ─── Main Landing Page ─── */
 export default function LandingPage() {
   const [showNav, setShowNav] = useState(false);
+  const [showDemoTour, setShowDemoTour] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -318,14 +320,14 @@ export default function LandingPage() {
               Keunggulan
             </a>
           </div>
-          <Link
-            href="/app"
+          <button
+            onClick={() => setShowDemoTour(true)}
             className="btn-gold text-sm px-5 py-2.5"
             style={{ boxShadow: '0 4px 20px rgba(226,192,68,0.3)' }}
           >
             <Play className="w-4 h-4" />
-            Coba Demo
-          </Link>
+            Lihat Demo
+          </button>
         </div>
       </nav>
 
@@ -397,13 +399,13 @@ export default function LandingPage() {
               <Sparkles className="w-5 h-5" />
               Coba Demo Gratis
             </Link>
-            <a
-              href="#cara-kerja"
+            <button
+              onClick={() => setShowDemoTour(true)}
               className="btn-glass text-base px-8 py-4 text-lg"
             >
-              Lihat Cara Kerja
-              <ArrowRight className="w-5 h-5" />
-            </a>
+              <Play className="w-5 h-5" />
+              Lihat Demo
+            </button>
           </div>
 
           {/* Hero Image / App Preview */}
@@ -1111,6 +1113,9 @@ export default function LandingPage() {
           </p>
         </div>
       </footer>
+
+      {/* ─── Demo Tour Modal ─── */}
+      <DemoTourModal isOpen={showDemoTour} onClose={() => setShowDemoTour(false)} />
     </div>
   );
 }
