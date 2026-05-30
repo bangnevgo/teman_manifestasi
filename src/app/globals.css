@@ -351,3 +351,14 @@
 
 .typing-dot:nth-child(2) { animation-delay: 0.2s; }
 .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+/* Landing page pulse glow */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 8px 40px rgba(226,192,68,0.5); }
+  50% { box-shadow: 0 8px 60px rgba(226,192,68,0.7), 0 0 80px rgba(154,75,235,0.3); }
+}
+
+/* Smooth scroll for landing page */
+html {
+  scroll-behavior: smooth;
+}
