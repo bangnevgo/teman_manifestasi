@@ -261,7 +261,9 @@ export default function DemoTourModal({ isOpen, onClose }: DemoTourModalProps) {
 function MockupRenderer({ type, color }: { type: string; color: string }) {
   const cardStyle = {
     background: 'rgba(30,16,50,0.5)',
-    border: '1px solid var(--border-color)',
+    borderWidth: '1px',
+    borderStyle: 'solid',
+    borderColor: 'var(--border-color)',
     borderRadius: '12px',
     padding: '1rem',
   };
@@ -271,7 +273,7 @@ function MockupRenderer({ type, color }: { type: string; color: string }) {
       return (
         <div className="space-y-4">
           {/* Affirmation */}
-          <div style={{ ...cardStyle, borderLeft: `4px solid var(--gold)` }}>
+          <div style={{ ...cardStyle, borderLeftWidth: '4px', borderLeftStyle: 'solid', borderLeftColor: 'var(--gold)' }}>
             <div className="text-[10px] font-bold uppercase tracking-wider mb-2" style={{ color: 'var(--gold)' }}>AFFIRMASI HARI INI ✨</div>
             <p className="text-sm font-medium leading-relaxed mb-3" style={{ color: 'var(--text-title)', fontFamily: 'var(--font-outfit)' }}>
               &quot;Aku adalah magnet bagi kemudahan, dan semesta selalu mendukung setiap langkahku.&quot;
@@ -347,7 +349,7 @@ function MockupRenderer({ type, color }: { type: string; color: string }) {
       return (
         <div className="space-y-4">
           {/* Goal Card */}
-          <div style={{ ...cardStyle, borderLeft: '4px solid var(--gold)' }}>
+          <div style={{ ...cardStyle, borderLeftWidth: '4px', borderLeftStyle: 'solid', borderLeftColor: 'var(--gold)' }}>
             <div className="text-xs font-bold mb-2" style={{ color: 'var(--text-title)' }}>🎯 Fokus Goal 3 Bulan</div>
             <p className="text-sm font-medium mb-2" style={{ color: 'var(--gold)' }}>Berhasil meluncurkan bisnis kosmetik sendiri dengan 100 penjualan pertama dalam 3 bulan</p>
             <span className="text-[10px]" style={{ color: 'var(--text-muted)' }}>Mengapa ini penting bagi jiwamu:</span>
@@ -355,13 +357,13 @@ function MockupRenderer({ type, color }: { type: string; color: string }) {
           </div>
 
           {/* Affirmation */}
-          <div style={{ ...cardStyle, borderLeft: '4px solid var(--accent)' }}>
+          <div style={{ ...cardStyle, borderLeftWidth: '4px', borderLeftStyle: 'solid', borderLeftColor: 'var(--accent)' }}>
             <div className="text-xs font-bold mb-2" style={{ color: 'var(--text-title)' }}>🗣️ Affirmasi Utama Kamu</div>
             <p className="text-base font-medium italic" style={{ color: 'var(--accent-hover)' }}>"Aku adalah magnet bagi ide-ide cemerlang dan kemudahan finansial."</p>
           </div>
 
           {/* Belief Reframe */}
-          <div style={{ ...cardStyle, borderLeft: '4px solid #ef4444' }}>
+          <div style={{ ...cardStyle, borderLeftWidth: '4px', borderLeftStyle: 'solid', borderLeftColor: '#ef4444' }}>
             <div className="text-xs font-bold mb-3" style={{ color: 'var(--text-title)' }}>🛡️ Memecah Limiting Beliefs</div>
             <div className="grid grid-cols-2 gap-3">
               <div className="p-3 rounded-lg" style={{ background: 'rgba(239,68,68,0.1)', border: '1px solid rgba(239,68,68,0.2)' }}>
@@ -376,7 +378,7 @@ function MockupRenderer({ type, color }: { type: string; color: string }) {
           </div>
 
           {/* Rituals */}
-          <div style={{ ...cardStyle, borderLeft: '4px solid var(--gold)' }}>
+          <div style={{ ...cardStyle, borderLeftWidth: '4px', borderLeftStyle: 'solid', borderLeftColor: 'var(--gold)' }}>
             <div className="text-xs font-bold mb-3" style={{ color: 'var(--text-title)' }}>🧘 Ritual Harian</div>
             {[
               'Meditasi visualisasi 3 menit diiringi audio 432Hz',
