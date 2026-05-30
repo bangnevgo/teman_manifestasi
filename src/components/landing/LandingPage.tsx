@@ -557,6 +557,274 @@ export default function LandingPage() {
             </p>
           </div>
 
+          {/* ─── App Mockup Visualization ─── */}
+          <div className="mb-20">
+            {/* Browser Frame */}
+            <div
+              className="rounded-2xl overflow-hidden"
+              style={{
+                background: 'rgba(15,7,32,0.95)',
+                border: '1px solid var(--border-color)',
+                boxShadow: '0 0 80px rgba(154,75,235,0.12), 0 0 160px rgba(226,192,68,0.06), 0 25px 50px rgba(0,0,0,0.5)',
+              }}
+            >
+              {/* Browser Top Bar */}
+              <div
+                className="flex items-center gap-3 px-5 py-3"
+                style={{ background: 'rgba(30,16,50,0.8)', borderBottom: '1px solid var(--border-color)' }}
+              >
+                <div className="flex items-center gap-2">
+                  <div className="w-3 h-3 rounded-full" style={{ background: '#ef4444' }} />
+                  <div className="w-3 h-3 rounded-full" style={{ background: '#eab308' }} />
+                  <div className="w-3 h-3 rounded-full" style={{ background: '#22c55e' }} />
+                </div>
+                <div
+                  className="flex-1 flex items-center justify-center"
+                >
+                  <div
+                    className="px-4 py-1 rounded-lg text-xs flex items-center gap-2"
+                    style={{ background: 'rgba(255,255,255,0.05)', color: 'var(--text-muted)', border: '1px solid rgba(255,255,255,0.05)' }}
+                  >
+                    <span className="w-3 h-3 flex items-center justify-center">
+                      <svg viewBox="0 0 16 16" fill="currentColor" className="w-3 h-3" style={{ color: 'var(--text-muted)' }}>
+                        <path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm.5 4.5l3 3.5-3 3.5V8.5H4v-1h4.5V4.5z" opacity="0.5"/>
+                      </svg>
+                    </span>
+                    teman-manifestasi.app
+                  </div>
+                </div>
+                <div className="w-16" />
+              </div>
+
+              {/* App Content - Sidebar + Main */}
+              <div className="flex min-h-[480px] md:min-h-[560px]">
+                {/* Sidebar */}
+                <div
+                  className="hidden md:flex flex-col w-56 shrink-0"
+                  style={{ background: 'rgba(20,10,40,0.6)', borderRight: '1px solid var(--border-color)' }}
+                >
+                  {/* Sidebar Header */}
+                  <div className="px-4 py-4 flex items-center gap-2" style={{ borderBottom: '1px solid var(--border-color)' }}>
+                    <span className="text-lg">✨</span>
+                    <span className="text-sm font-bold" style={{ color: 'var(--text-title)' }}>Teman Manifestasi</span>
+                  </div>
+                  {/* Nav Items */}
+                  <div className="flex-1 py-3 px-2 space-y-1">
+                    {[
+                      { icon: '🏠', label: 'Dashboard', active: true },
+                      { icon: '📋', label: 'Blueprint', active: false },
+                      { icon: '✍️', label: 'Journal', active: false },
+                      { icon: '🖼️', label: 'Vision Board', active: false },
+                      { icon: '💬', label: 'AI Coach', active: false },
+                      { icon: '📖', label: 'Evidence Log', active: false },
+                    ].map((item) => (
+                      <div
+                        key={item.label}
+                        className="flex items-center gap-3 px-3 py-2 rounded-lg text-xs"
+                        style={{
+                          background: item.active ? 'rgba(154,75,235,0.15)' : 'transparent',
+                          color: item.active ? 'var(--accent-hover)' : 'var(--text-muted)',
+                          border: item.active ? '1px solid rgba(154,75,235,0.3)' : '1px solid transparent',
+                        }}
+                      >
+                        <span>{item.icon}</span>
+                        <span className="font-medium">{item.label}</span>
+                      </div>
+                    ))}
+                  </div>
+                  {/* Audio */}
+                  <div className="px-3 py-3" style={{ borderTop: '1px solid var(--border-color)' }}>
+                    <div className="flex items-center gap-2">
+                      <span className="text-xs" style={{ color: 'var(--gold)' }}>🔊</span>
+                      <span className="text-[10px] font-medium" style={{ color: 'var(--gold)' }}>432Hz</span>
+                      <div className="flex items-end gap-[2px] h-3">
+                        <span className="w-[2px] bg-[var(--gold)] rounded-full" style={{ height: '4px' }} />
+                        <span className="w-[2px] bg-[var(--gold)] rounded-full" style={{ height: '8px' }} />
+                        <span className="w-[2px] bg-[var(--gold)] rounded-full" style={{ height: '6px' }} />
+                        <span className="w-[2px] bg-[var(--gold)] rounded-full" style={{ height: '10px' }} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Main Content Area */}
+                <div className="flex-1 overflow-hidden">
+                  {/* Top Header */}
+                  <div
+                    className="flex items-center justify-between px-5 py-3"
+                    style={{ borderBottom: '1px solid var(--border-color)', background: 'rgba(15,7,32,0.5)' }}
+                  >
+                    <div>
+                      <span className="text-xs" style={{ color: 'var(--text-muted)' }}>Selamat datang,</span>
+                      <span className="text-sm font-bold ml-1" style={{ color: 'var(--text-title)' }}>Manifestor</span>
+                    </div>
+                    <div className="flex items-center gap-3">
+                      <span className="px-2 py-0.5 rounded-full text-[10px] font-bold" style={{ background: 'rgba(226,192,68,0.15)', color: 'var(--gold)' }}>
+                        Amethyst Gold
+                      </span>
+                      <div className="w-7 h-7 rounded-full" style={{ background: 'linear-gradient(135deg, var(--accent), var(--gold))' }} />
+                    </div>
+                  </div>
+
+                  {/* Dashboard Grid */}
+                  <div className="p-4 md:p-5 space-y-4">
+                    {/* Top Row: Affirmation + Micro-Action */}
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      {/* Affirmation Card */}
+                      <div
+                        className="rounded-xl p-4"
+                        style={{
+                          background: 'rgba(30,16,50,0.5)',
+                          border: '1px solid var(--border-color)',
+                          borderLeft: '4px solid var(--gold)',
+                          backgroundClip: 'padding-box',
+                        }}
+                      >
+                        <div className="text-[10px] font-bold uppercase tracking-wider mb-2" style={{ color: 'var(--gold)' }}>
+                          AFFIRMASI HARI INI ✨
+                        </div>
+                        <p className="text-xs font-medium leading-relaxed mb-3" style={{ color: 'var(--text-title)', fontFamily: 'var(--font-outfit)' }}>
+                          &quot;Aku adalah magnet bagi kemudahan, dan semesta selalu mendukung setiap langkahku.&quot;
+                        </p>
+                        <div className="flex items-center gap-2">
+                          <div className="px-2 py-1 rounded-lg text-[9px] font-semibold" style={{ background: 'linear-gradient(135deg, var(--gold), var(--accent))', color: '#fff' }}>
+                            🔊 Dengarkan
+                          </div>
+                          <div className="px-2 py-1 rounded-lg text-[9px]" style={{ background: 'rgba(255,255,255,0.05)', color: 'var(--text-muted)', border: '1px solid var(--border-color)' }}>
+                            ↻ Ganti
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Micro-Action Card */}
+                      <div
+                        className="rounded-xl p-4"
+                        style={{ background: 'rgba(30,16,50,0.5)', border: '1px solid var(--border-color)' }}
+                      >
+                        <div className="flex items-center justify-between mb-2">
+                          <span className="text-[10px] font-bold" style={{ color: 'var(--text-title)' }}>Micro-Action Hari Ini ✨</span>
+                          <span className="px-1.5 py-0.5 rounded-full text-[8px] font-semibold" style={{ background: 'rgba(226,192,68,0.15)', color: 'var(--gold)' }}>Emosi + Aksi</span>
+                        </div>
+                        <div className="flex items-start gap-2 p-2 rounded-lg" style={{ background: 'rgba(255,255,255,0.03)' }}>
+                          <div className="w-4 h-4 rounded mt-0.5 shrink-0 border" style={{ borderColor: 'var(--accent)', background: 'var(--accent)' }}>
+                            <svg viewBox="0 0 16 16" fill="white" className="w-4 h-4"><path d="M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z"/></svg>
+                          </div>
+                          <span className="text-[11px]" style={{ color: 'var(--text-primary)' }}>
+                            Tulis 1 hal yang kamu syukuri di notes handphone-mu sekarang.
+                          </span>
+                        </div>
+                        <div className="mt-2 p-2 rounded-lg text-[10px] text-center font-medium" style={{ background: 'rgba(16,185,129,0.1)', color: '#34d399' }}>
+                          Hebat! Semesta membantu langkah yang bergerak! ✨🚀
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Bottom Row: Energy + Chart + Evidence */}
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                      {/* Energy Check-In */}
+                      <div
+                        className="rounded-xl p-4"
+                        style={{ background: 'rgba(30,16,50,0.5)', border: '1px solid var(--border-color)' }}
+                      >
+                        <div className="text-[10px] font-bold mb-2" style={{ color: 'var(--text-title)' }}>Energi & Vibrasi Check-In</div>
+                        <div className="flex items-center gap-1.5 mb-2">
+                          {[2, 4, 6, 8, 10].map((val) => (
+                            <div
+                              key={val}
+                              className="w-6 h-6 rounded-md text-[9px] font-bold flex items-center justify-center"
+                              style={{
+                                background: val === 8 ? 'var(--accent)' : 'rgba(255,255,255,0.05)',
+                                color: val === 8 ? '#fff' : 'var(--text-muted)',
+                                boxShadow: val === 8 ? '0 2px 8px rgba(154,75,235,0.3)' : 'none',
+                              }}
+                            >
+                              {val}
+                            </div>
+                          ))}
+                        </div>
+                        <div className="rounded-lg p-2 mb-2" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid var(--border-color)' }}>
+                          <span className="text-[9px]" style={{ color: 'var(--text-muted)' }}>Syukur hari ini: Kopi pagi hangat ☕</span>
+                        </div>
+                        <div className="px-2 py-1.5 rounded-lg text-[9px] font-semibold text-center" style={{ background: 'linear-gradient(135deg, var(--gold), var(--accent))', color: '#fff' }}>
+                          Simpan Energi
+                        </div>
+                      </div>
+
+                      {/* Vibration Chart */}
+                      <div
+                        className="rounded-xl p-4"
+                        style={{ background: 'rgba(30,16,50,0.5)', border: '1px solid var(--border-color)' }}
+                      >
+                        <div className="text-[10px] font-bold mb-3" style={{ color: 'var(--text-title)' }}>Analisis Vibrasi Mingguan</div>
+                        {/* Mini SVG Chart */}
+                        <svg width="100%" height="80" viewBox="0 0 200 80" className="w-full">
+                          {/* Grid */}
+                          {[20, 35, 50, 65, 80].map((y) => (
+                            <line key={y} x1="20" y1={y} x2="190" y2={y} stroke="var(--border-color)" strokeWidth="0.5" strokeDasharray="3,3" />
+                          ))}
+                          {/* Area */}
+                          <defs>
+                            <linearGradient id="mockGrad" x1="0" y1="0" x2="0" y2="1">
+                              <stop offset="0%" stopColor="var(--gold)" stopOpacity="0.3" />
+                              <stop offset="100%" stopColor="var(--gold)" stopOpacity="0.02" />
+                            </linearGradient>
+                          </defs>
+                          <path d="M 20,35 C 50,30 70,20 90,25 C 110,30 130,15 150,20 C 170,25 180,18 190,22 L 190,80 L 20,80 Z" fill="url(#mockGrad)" />
+                          <path d="M 20,35 C 50,30 70,20 90,25 C 110,30 130,15 150,20 C 170,25 180,18 190,22" fill="none" stroke="var(--gold)" strokeWidth="2.5" strokeLinecap="round" />
+                          {/* Points */}
+                          <circle cx="20" cy="35" r="3.5" fill="var(--accent)" stroke="var(--gold)" strokeWidth="1.5" />
+                          <circle cx="60" cy="27" r="3.5" fill="var(--accent)" stroke="var(--gold)" strokeWidth="1.5" />
+                          <circle cx="90" cy="25" r="3.5" fill="var(--accent)" stroke="var(--gold)" strokeWidth="1.5" />
+                          <circle cx="120" cy="18" r="3.5" fill="var(--accent)" stroke="var(--gold)" strokeWidth="1.5" />
+                          <circle cx="150" cy="20" r="3.5" fill="var(--accent)" stroke="var(--gold)" strokeWidth="1.5" />
+                          <circle cx="190" cy="22" r="3.5" fill="var(--accent)" stroke="var(--gold)" strokeWidth="1.5" />
+                          {/* Labels */}
+                          <text x="20" y="76" textAnchor="middle" fill="var(--text-muted)" fontSize="7">Sen</text>
+                          <text x="60" y="76" textAnchor="middle" fill="var(--text-muted)" fontSize="7">Sel</text>
+                          <text x="90" y="76" textAnchor="middle" fill="var(--text-muted)" fontSize="7">Rab</text>
+                          <text x="120" y="76" textAnchor="middle" fill="var(--text-muted)" fontSize="7">Kam</text>
+                          <text x="150" y="76" textAnchor="middle" fill="var(--text-muted)" fontSize="7">Jum</text>
+                          <text x="190" y="76" textAnchor="middle" fill="var(--text-muted)" fontSize="7">Sab</text>
+                        </svg>
+                        <p className="text-[9px] mt-1" style={{ color: 'var(--text-muted)' }}>Vibrasimu cukup baik! 💫</p>
+                      </div>
+
+                      {/* Evidence Quick View */}
+                      <div
+                        className="rounded-xl p-4 flex flex-col justify-between"
+                        style={{ background: 'rgba(30,16,50,0.5)', border: '1px solid var(--border-color)' }}
+                      >
+                        <div>
+                          <div className="text-[10px] font-bold mb-1" style={{ color: 'var(--text-title)' }}>Tanda Sinkronisitas</div>
+                          <div className="p-2 rounded-lg space-y-1.5 mb-2" style={{ background: 'rgba(255,255,255,0.03)' }}>
+                            <div>
+                              <span className="inline-block px-1 py-0.5 rounded text-[7px] font-bold mb-0.5" style={{ background: 'rgba(226,192,68,0.15)', color: 'var(--gold)' }}>Angel Number</span>
+                              <p className="text-[9px]" style={{ color: 'var(--text-primary)' }}>Melihat plat nomor 1111 saat berangkat kerja.</p>
+                            </div>
+                          </div>
+                        </div>
+                        <div className="p-2 rounded-lg" style={{ background: 'rgba(154,75,235,0.08)', border: '1px solid rgba(154,75,235,0.15)' }}>
+                          <span className="text-[8px] font-bold" style={{ color: 'var(--accent)' }}>✨ Validasi AI:</span>
+                          <p className="text-[8px] mt-0.5" style={{ color: 'var(--text-primary)' }}>Sinkronisitas kuat! Sistem retikular aktif selaras dengan getaran kemudahan ✨</p>
+                        </div>
+                        <div className="px-2 py-1.5 rounded-lg text-[9px] font-medium text-center mt-2" style={{ background: 'rgba(255,255,255,0.05)', color: 'var(--text-primary)', border: '1px solid var(--border-color)' }}>
+                          Catat Sinkronisitas
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Mockup Label */}
+            <div className="text-center mt-6">
+              <p className="text-xs" style={{ color: 'var(--text-muted)' }}>
+                Tampilan Dashboard Teman Manifestasi — Klik <Link href="/app" className="font-semibold underline" style={{ color: 'var(--gold)' }}>Coba Demo</Link> untuk merasakan langsung
+              </p>
+            </div>
+          </div>
+
           {/* Feature Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {features.map((feature, i) => (
